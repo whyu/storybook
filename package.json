@@ -1,8 +1,24 @@
 {
-  "name": "genai-storybook",
+  "name": "genai-component-library",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "main": "./dist/genai-component-library.umd.cjs",
+  "module": "./dist/genai-component-library.js",
+  "types": "./dist/genai-component-library.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/genai-component-library.d.ts",
+      "import": "./dist/genai-component-library.js",
+      "require": "./dist/genai-component-library.umd.cjs"
+    },
+    "./dist/style.css": {
+      "default": "./dist/genai-component-library.css"
+    }
+  },
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
